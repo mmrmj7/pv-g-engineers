@@ -1,0 +1,2888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PV &amp; G Engineers Pvt. Ltd. — Deye Solar Inverters, Hybrid &amp; BESS Distributor</title>
+  <meta name="description" content="PV &amp; G Engineers Pvt. Ltd., Jodhpur — Authorized distributor of Deye On-Grid &amp; Hybrid solar inverters, Battery Energy Storage Systems (BESS), and turnkey solar EPC solutions since 2013." />
+  <meta name="theme-color" content="#881038" />
+  <link rel="icon" type="image/png" href="assets/pvg-logo-transparent.png" />
+
+  <!-- Preconnect for crisp modern corporate typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       PV & G ENGINEERS PVT. LTD. — DESIGN SYSTEM
+       Brand palette sampled directly from the official logo:
+       Crimson #881038 · Charcoal Slate #606060 · Clean White
+       ============================================================ */
+    :root {
+      --brand: #881038;
+      --brand-dark: #680b2a;
+      --brand-light: #f9eff2;
+      --brand-border: #ead2da;
+
+      --ink: #12151a;
+      --ink-2: #2c313a;
+      --muted: #5a616d;
+      --subtle: #7e8694;
+
+      --white: #ffffff;
+      --surface: #f6f7f9;
+      --surface-2: #eef0f4;
+      --border: #e3e6ec;
+      --dark: #0f1217;
+      --dark-card: #171b22;
+      --dark-border: rgba(255, 255, 255, 0.1);
+
+      --radius-sm: 8px;
+      --radius: 12px;
+      --radius-lg: 18px;
+
+      --shadow-sm: 0 2px 8px rgba(18, 21, 26, 0.04);
+      --shadow: 0 12px 32px rgba(18, 21, 26, 0.07);
+      --shadow-lg: 0 24px 60px rgba(18, 21, 26, 0.14);
+
+      --max-w: 1180px;
+      --nav-h: 74px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+      font-size: 15.5px;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin: 0;
+    }
+
+    p { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; height: auto; }
+    button { font-family: inherit; cursor: pointer; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 14.5px;
+      line-height: 1;
+      border: 1px solid transparent;
+      transition: transform 0.18s var(--ease), background-color 0.18s var(--ease), border-color 0.18s var(--ease), box-shadow 0.18s var(--ease), color 0.18s var(--ease);
+      white-space: nowrap;
+    }
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: var(--brand);
+      color: var(--white);
+      box-shadow: 0 6px 18px rgba(136, 16, 56, 0.22);
+    }
+    .btn-primary:hover {
+      background: var(--brand-dark);
+      box-shadow: 0 8px 22px rgba(136, 16, 56, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background: var(--surface);
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.34);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.24);
+      border-color: rgba(255, 255, 255, 0.6);
+    }
+
+    .btn-dark {
+      background: var(--ink);
+      color: var(--white);
+    }
+    .btn-dark:hover {
+      background: var(--ink-2);
+    }
+
+    .btn-sm {
+      padding: 10px 16px;
+      font-size: 13.5px;
+    }
+
+    /* Section Header */
+    .section {
+      padding: 88px 0;
+    }
+    .section-surface {
+      background: var(--surface);
+    }
+    .section-dark {
+      background: var(--dark);
+      color: var(--white);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--brand);
+      margin-bottom: 14px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 18px;
+      height: 2px;
+      background: var(--brand);
+      display: inline-block;
+    }
+    .section-dark .eyebrow {
+      color: #f089a9;
+    }
+    .section-dark .eyebrow::before {
+      background: #f089a9;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 44px;
+      flex-wrap: wrap;
+    }
+    .section-title {
+      font-size: clamp(28px, 3.4vw, 40px);
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .section-dark .section-title {
+      color: var(--white);
+    }
+    .section-sub {
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 540px;
+      margin-top: 12px;
+    }
+    .section-dark .section-sub {
+      color: #b4bbc7;
+    }
+
+    /* ============================================================
+       TOP UTILITY BAR & STICKY HEADER
+       ============================================================ */
+    .topbar {
+      background: var(--dark);
+      color: #d6dbe3;
+      font-size: 12.5px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 36px;
+      gap: 16px;
+    }
+    .topbar-group {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .topbar a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #d6dbe3;
+      transition: color 0.15s;
+    }
+    .topbar a:hover { color: var(--white); }
+    .topbar-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #22c55e;
+      display: inline-block;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.2s var(--ease);
+    }
+    .header.scrolled {
+      box-shadow: 0 6px 24px rgba(18, 21, 26, 0.06);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: var(--nav-h);
+      gap: 24px;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+    .brand-logo {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+    }
+    .brand-divider {
+      width: 1px;
+      height: 28px;
+      background: var(--border);
+      display: inline-block;
+    }
+    .partner-lockup {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1px;
+      line-height: 1;
+    }
+    .partner-lockup span {
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--subtle);
+    }
+    .deye-nav-logo {
+      height: 19px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    /* Official Partner Strip */
+    .partner-strip {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+    }
+    .partner-strip-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px 32px;
+    }
+    .partner-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--subtle);
+    }
+    .partner-badges {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px 36px;
+    }
+    .partner-badge-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-2);
+    }
+    .partner-badge-item img.deye-strip-logo {
+      height: 26px;
+      width: auto;
+      object-fit: contain;
+    }
+    .cert-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--brand);
+      display: inline-block;
+    }
+
+    /* Real Deye Cutout Studio Backdrop */
+    .product-media.studio-cutout {
+      background: radial-gradient(circle at 50% 38%, #ffffff 0%, #f1f4f8 68%, #e6ebf2 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 20px 10px;
+    }
+    .product-media.studio-cutout img {
+      width: auto;
+      height: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 14px 20px rgba(10, 26, 56, 0.14));
+      transition: transform 0.35s var(--ease);
+    }
+    .product-card:hover .product-media.studio-cutout img {
+      transform: scale(1.05) translateY(-3px);
+    }
+    .deye-mini-chip {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: rgba(255, 255, 255, 0.96);
+      padding: 5px 9px;
+      border-radius: 6px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      display: inline-flex;
+      align-items: center;
+    }
+    .deye-mini-chip img {
+      height: 14px;
+      width: auto;
+      display: block;
+    }
+    .spotlight-side img.cutout-img {
+      width: auto;
+      height: 290px;
+      max-width: 100%;
+      object-fit: contain;
+      box-shadow: none;
+      border-radius: 0;
+      aspect-ratio: auto;
+      filter: drop-shadow(0 18px 28px rgba(10, 26, 56, 0.16));
+    }
+    .spotlight-brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .spotlight-brand-row .spotlight-badge {
+      margin-bottom: 0;
+    }
+    .spotlight-deye-logo {
+      height: 26px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    /* ============================================================
+       SMART MONITORING DASHBOARD SECTION (Deye Cloud Preview)
+       ============================================================ */
+    .monitor-shell {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .monitor-topbar {
+      background: #0d1629;
+      color: var(--white);
+      padding: 14px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .monitor-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .monitor-brand-pill {
+      background: var(--white);
+      padding: 4px 10px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .monitor-brand-pill img {
+      height: 16px;
+      width: auto;
+    }
+    .monitor-title-text {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #e6ecf5;
+    }
+    .monitor-live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      background: rgba(34, 197, 94, 0.16);
+      color: #7ee7a5;
+      border: 1px solid rgba(34, 197, 94, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .pulse-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #22c55e;
+      animation: livePulse 2s ease-in-out infinite;
+    }
+    @keyframes livePulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.3); }
+    }
+    .monitor-site-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .site-tab {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #c8d2e3;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      transition: background 0.16s, color 0.16s, border-color 0.16s;
+    }
+    .site-tab:hover {
+      background: rgba(255, 255, 255, 0.16);
+      color: var(--white);
+    }
+    .site-tab.active {
+      background: var(--white);
+      color: #0d1629;
+      border-color: var(--white);
+    }
+    .monitor-body {
+      padding: 26px;
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 24px;
+      background: #fafbfd;
+    }
+    .mon-kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .mon-kpi {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+    }
+    .mon-kpi-label {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .mon-kpi-val {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-top: 6px;
+      letter-spacing: -0.02em;
+    }
+    .mon-kpi-val small {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-left: 2px;
+    }
+    .mon-kpi-val.green { color: #15803d; }
+    .mon-kpi-val.brand { color: var(--brand); }
+    .mon-kpi-val.navy { color: #0a2472; }
+
+    .mon-chart-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 18px 20px 14px;
+    }
+    .mon-chart-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .mon-chart-head strong {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .mon-legend {
+      display: flex;
+      gap: 14px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .mon-legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .leg-swatch {
+      width: 10px;
+      height: 3px;
+      border-radius: 2px;
+      display: inline-block;
+    }
+    .mon-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Live Flow Card */
+    .mon-flow-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .mon-flow-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .mon-flow-head strong {
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .mon-status-chip {
+      font-size: 11px;
+      font-weight: 600;
+      color: #15803d;
+      background: #ecfdf3;
+      border: 1px solid #bbf7d0;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+    .flow-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .flow-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border: 1px solid var(--surface-2);
+      background: var(--surface);
+      border-radius: 8px;
+      font-size: 13px;
+    }
+    .flow-item-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--ink-2);
+      font-weight: 500;
+    }
+    .flow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .flow-item strong {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+    .soc-bar-wrap {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--surface-2);
+    }
+    .soc-label-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-2);
+      margin-bottom: 6px;
+    }
+    .soc-track {
+      height: 8px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .soc-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #0a2472 0%, #881038 100%);
+      transition: width 0.55s var(--ease);
+    }
+    .mon-disclaimer {
+      margin-top: 12px;
+      font-size: 11px;
+      color: var(--subtle);
+    }
+
+    /* Monitoring Feature Grid */
+    .mon-features {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .mon-feat-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .mon-feat-card:hover {
+      border-color: #cbd2de;
+      box-shadow: var(--shadow-sm);
+    }
+    .mon-feat-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: #eef2fa;
+      color: #0a2472;
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+    .mon-feat-card h4 {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .mon-feat-card p {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* Upgrade preview footer banner inside footer logo area */
+    .footer-logos {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .footer-logo-badge {
+      display: inline-flex;
+      background: var(--white);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 0;
+    }
+    .footer-logo-badge img.deye-foot-logo {
+      height: 24px;
+      width: auto;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--ink-2);
+      position: relative;
+      padding: 6px 0;
+      transition: color 0.18s;
+    }
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--brand);
+      transition: width 0.22s var(--ease);
+    }
+    .nav-links a:hover { color: var(--brand); }
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .menu-btn {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+    }
+
+    /* Mobile Drawer */
+    .mobile-menu {
+      display: none;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 16px 24px 22px;
+      box-shadow: var(--shadow);
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block;
+      padding: 12px 0;
+      font-weight: 500;
+      color: var(--ink-2);
+      border-bottom: 1px solid var(--surface-2);
+    }
+    .mobile-menu .btn {
+      width: 100%;
+      margin-top: 14px;
+    }
+
+    /* ============================================================
+       HERO SECTION
+       ============================================================ */
+    .hero {
+      position: relative;
+      min-height: 580px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--dark);
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        95deg,
+        rgba(12, 15, 20, 0.9) 0%,
+        rgba(12, 15, 20, 0.72) 44%,
+        rgba(12, 15, 20, 0.28) 76%,
+        rgba(12, 15, 20, 0.14) 100%
+      );
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      padding: 84px 0 92px;
+      max-width: 660px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: var(--white);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+    .hero-badge span.dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #f06590;
+    }
+    .hero h1 {
+      font-size: clamp(36px, 5vw, 56px);
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: -0.03em;
+      line-height: 1.07;
+    }
+    .hero p.lead {
+      margin-top: 20px;
+      font-size: clamp(16px, 1.5vw, 18px);
+      color: rgba(255, 255, 255, 0.86);
+      line-height: 1.6;
+      max-width: 560px;
+    }
+    .hero-cta {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .hero-meta {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.78);
+    }
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Clean KPI Strip */
+    .kpi-strip {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .kpi-item {
+      padding: 28px 24px;
+      border-right: 1px solid var(--border);
+    }
+    .kpi-item:first-child { padding-left: 0; }
+    .kpi-item:last-child { border-right: none; padding-right: 0; }
+    .kpi-value {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(26px, 2.5vw, 32px);
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+    .kpi-value em {
+      font-style: normal;
+      color: var(--brand);
+    }
+    .kpi-label {
+      margin-top: 6px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* ============================================================
+       PRODUCTS SECTION (Tabs + Cards)
+       ============================================================ */
+    .tabs {
+      display: inline-flex;
+      background: var(--surface);
+      padding: 4px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: transparent;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--muted);
+      transition: background-color 0.18s, color 0.18s, box-shadow 0.18s;
+    }
+    .tab-btn:hover { color: var(--ink); }
+    .tab-btn.active {
+      background: var(--white);
+      color: var(--brand);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .product-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease), border-color 0.22s var(--ease);
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: #cfd4de;
+    }
+    .product-card.hidden {
+      display: none;
+    }
+    .product-media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--surface);
+      position: relative;
+    }
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s var(--ease);
+    }
+    .product-card:hover .product-media img {
+      transform: scale(1.04);
+    }
+    .product-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--ink);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 6px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+    .product-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .product-range {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--brand);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .product-body h3 {
+      margin-top: 8px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .product-body p {
+      margin-top: 10px;
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    .spec-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 16px;
+      margin-bottom: 20px;
+    }
+    .spec-pill {
+      font-size: 12px;
+      font-weight: 500;
+      background: var(--surface);
+      color: var(--ink-2);
+      border: 1px solid var(--border);
+      padding: 4px 9px;
+      border-radius: 5px;
+    }
+    .product-footer {
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid var(--surface-2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .link-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--brand);
+      background: none;
+      border: none;
+      padding: 0;
+      transition: gap 0.18s var(--ease);
+    }
+    .link-arrow:hover { gap: 10px; }
+
+    /* ============================================================
+       FEATURED HIGHLIGHT: 25kW DEYE ON-GRID INVERTER
+       (Clean business-class showcase from the promotional offer)
+       ============================================================ */
+    .spotlight {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand);
+      border-radius: var(--radius);
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .spotlight-content {
+      padding: 44px;
+    }
+    .spotlight-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--brand-light);
+      color: var(--brand);
+      border: 1px solid var(--brand-border);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .spotlight-content h3 {
+      font-size: clamp(24px, 2.6vw, 32px);
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .spotlight-content > p {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 15.5px;
+      max-width: 580px;
+    }
+    .spotlight-features {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px 20px;
+    }
+    .feat-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-2);
+    }
+    .feat-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--brand);
+      flex-shrink: 0;
+    }
+    .spotlight-specs {
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .s-spec-val {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .s-spec-lbl {
+      font-size: 12px;
+      color: var(--subtle);
+      margin-top: 2px;
+    }
+    .spotlight-actions {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .spotlight-side {
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 28px;
+      text-align: center;
+    }
+    .spotlight-side img {
+      width: 100%;
+      max-width: 340px;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow);
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+    }
+    .spotlight-caption {
+      margin-top: 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* ============================================================
+       BESS ARCHITECTURE SECTION (DARK)
+       ============================================================ */
+    .bess-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .bess-flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 32px;
+    }
+    .flow-node {
+      background: var(--dark-card);
+      border: 1px solid var(--dark-border);
+      border-radius: var(--radius-sm);
+      padding: 16px 12px;
+      text-align: center;
+      position: relative;
+    }
+    .flow-node strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--white);
+      margin-top: 8px;
+    }
+    .flow-node span {
+      display: block;
+      font-size: 11px;
+      color: #9ba3b2;
+      margin-top: 2px;
+    }
+    .flow-num {
+      font-size: 11px;
+      font-weight: 700;
+      color: #f089a9;
+      letter-spacing: 0.08em;
+    }
+    .bess-stats {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--dark-border);
+    }
+    .bess-stat strong {
+      display: block;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--white);
+    }
+    .bess-stat span {
+      font-size: 12.5px;
+      color: #9ba3b2;
+    }
+    .bess-media {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--dark-border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .bess-media img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    /* ============================================================
+       SERVICES GRID
+       ============================================================ */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--white);
+    }
+    .service-card {
+      padding: 32px 26px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.2s var(--ease);
+    }
+    .service-card:hover {
+      background: var(--surface);
+    }
+    .service-num {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--brand);
+      margin-bottom: 18px;
+    }
+    .service-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* ============================================================
+       PROJECTS PORTFOLIO
+       ============================================================ */
+    .projects-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .projects-table th,
+    .projects-table td {
+      padding: 16px 22px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 14.5px;
+    }
+    .projects-table th {
+      background: var(--surface);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .projects-table tr:last-child td {
+      border-bottom: none;
+    }
+    .projects-table tbody tr {
+      transition: background-color 0.15s;
+    }
+    .projects-table tbody tr:hover {
+      background: #fafbfc;
+    }
+    .cap-badge {
+      display: inline-block;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--brand);
+      background: var(--brand-light);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .clients-bar {
+      margin-top: 32px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      padding: 20px 24px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .clients-label {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--subtle);
+      margin-right: 6px;
+    }
+    .client-name {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink-2);
+    }
+
+    /* ============================================================
+       CONTACT & LOCATION SECTION
+       ============================================================ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+    .contact-panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .form-field.full {
+      grid-column: 1 / -1;
+    }
+    .form-field label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-2);
+    }
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--ink);
+      background: var(--surface);
+      transition: border-color 0.16s, background-color 0.16s, box-shadow 0.16s;
+      outline: none;
+    }
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      background: var(--white);
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(136, 16, 56, 0.1);
+    }
+    .form-field textarea {
+      resize: vertical;
+      min-height: 88px;
+    }
+    .form-actions {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .form-note {
+      font-size: 12.5px;
+      color: var(--subtle);
+      margin-top: 10px;
+    }
+
+    /* Location Map Card */
+    .map-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .map-frame-wrap {
+      position: relative;
+      flex: 1;
+      min-height: 300px;
+      background: var(--surface-2);
+    }
+    .map-frame-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .map-details {
+      padding: 26px 28px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+    .info-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: var(--brand-light);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .info-row strong {
+      display: block;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--subtle);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+    .info-row a:hover { color: var(--brand); }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    .footer {
+      background: var(--dark);
+      color: #b4bbc7;
+      padding: 60px 0 28px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 40px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid var(--dark-border);
+    }
+    .footer-logo-badge {
+      display: inline-flex;
+      background: var(--white);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 16px;
+    }
+    .footer-logo-badge img {
+      height: 38px;
+      width: auto;
+    }
+    .footer p.desc {
+      font-size: 14px;
+      color: #9ba3b2;
+      max-width: 310px;
+      line-height: 1.6;
+    }
+    .footer h4 {
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+    }
+    .footer-links a:hover { color: var(--white); }
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+      color: #7d8594;
+    }
+
+    /* ============================================================
+       MODAL (TECHNICAL SPECS)
+       ============================================================ */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background: rgba(12, 15, 20, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--white);
+      width: 100%;
+      max-width: 560px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      animation: modalIn 0.2s var(--ease);
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .modal-head {
+      padding: 22px 26px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .modal-head h3 {
+      font-size: 20px;
+      font-weight: 700;
+    }
+    .modal-close {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--ink-2);
+      font-size: 18px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .modal-close:hover { background: var(--surface-2); }
+    .modal-body {
+      padding: 22px 26px;
+      max-height: 62vh;
+      overflow-y: auto;
+    }
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .spec-table tr {
+      border-bottom: 1px solid var(--surface-2);
+    }
+    .spec-table tr:last-child { border-bottom: none; }
+    .spec-table td {
+      padding: 10px 4px;
+      font-size: 13.5px;
+    }
+    .spec-table td:first-child {
+      color: var(--muted);
+      width: 48%;
+    }
+    .spec-table td:last-child {
+      color: var(--ink);
+      font-weight: 600;
+      text-align: right;
+    }
+    .modal-foot {
+      padding: 18px 26px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Floating WhatsApp Button */
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 150;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: #1fa855;
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 26px rgba(31, 168, 85, 0.38);
+      transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+    }
+    .wa-float:hover {
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 14px 30px rgba(31, 168, 85, 0.45);
+    }
+
+    /* Scroll Reveal (Progressive enhancement: crisp & fast) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ============================================================
+       RESPONSIVE BREAKPOINTS
+       ============================================================ */
+    @media (max-width: 1024px) {
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .spotlight { grid-template-columns: 1fr; }
+      .spotlight-side { border-left: none; border-top: 1px solid var(--border); }
+      .bess-grid { grid-template-columns: 1fr; }
+      .monitor-body { grid-template-columns: 1fr; }
+      .mon-features { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .kpi-item { border-bottom: 1px solid var(--border); padding: 22px 20px; }
+      .kpi-item:first-child { padding-left: 20px; }
+      .kpi-item:nth-child(2n) { border-right: none; }
+      .kpi-item:nth-last-child(-n+2) { border-bottom: none; }
+    }
+
+    @media (max-width: 820px) {
+      .topbar { display: none; }
+      .brand-divider, .partner-lockup { display: none; }
+      .nav-links, .nav-actions .btn-outline { display: none; }
+      .menu-btn { display: inline-flex; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .mon-kpi-row { grid-template-columns: repeat(2, 1fr); }
+      .projects-wrap { overflow-x: auto; }
+      .projects-table { min-width: 600px; }
+    }
+
+    @media (max-width: 640px) {
+      .section { padding: 64px 0; }
+      .hero { min-height: 500px; }
+      .hero-inner { padding: 64px 0 72px; }
+      .hero-scrim {
+        background: linear-gradient(
+          180deg,
+          rgba(12, 15, 20, 0.85) 0%,
+          rgba(12, 15, 20, 0.78) 65%,
+          rgba(12, 15, 20, 0.88) 100%
+        );
+      }
+      .product-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .mon-features { grid-template-columns: 1fr; }
+      .mon-body { padding: 18px; }
+      .spotlight-content { padding: 28px 22px; }
+      .spotlight-features { grid-template-columns: 1fr; }
+      .spotlight-specs { grid-template-columns: repeat(2, 1fr); }
+      .bess-flow { grid-template-columns: repeat(2, 1fr); }
+      .form-grid { grid-template-columns: 1fr; }
+      .contact-panel { padding: 26px 20px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+      .brand-logo { height: 38px; }
+      .nav-actions .btn-primary { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-group">
+        <span><span class="topbar-dot"></span>&nbsp;&nbsp;Authorized Deye Solar &amp; BESS Distributor</span>
+        <span>Jodhpur, Rajasthan &middot; Est. 2013</span>
+      </div>
+      <div class="topbar-group">
+        <a href="tel:+919001298345">+91 90012 98345</a>
+        <a href="mailto:info@pvgengineers.in">info@pvgengineers.in</a>
+        <a href="https://maps.app.goo.gl/DBWo6WYu5Fsma9Ri7" target="_blank" rel="noopener">Locate Office &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="header" id="siteHeader">
+    <div class="container nav">
+      <div class="brand-link">
+        <a href="#top" aria-label="PV &amp; G Engineers Pvt. Ltd. Home">
+          <img src="assets/pvg-logo-transparent.png" alt="PV &amp; G Engineers Pvt. Ltd. — Upgrade The Energy" class="brand-logo" width="220" height="63" />
+        </a>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <a href="https://www.deyeinverter.com/" target="_blank" rel="noopener" class="partner-lockup" aria-label="Authorized Deye Distributor">
+          <span>Authorized Partner</span>
+          <img src="assets/deye-logo-transparent.png" alt="Deye Inverter Technology" class="deye-nav-logo" />
+        </a>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#monitoring">Monitoring</a></li>
+        <li><a href="#bess">BESS</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#location">Location</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:+919001298345" class="btn btn-outline btn-sm">Call Sales</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Get a Quote</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#products">Products</a>
+      <a href="#monitoring">Smart Monitoring</a>
+      <a href="#bess">BESS Storage</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#location">Office Location</a>
+      <a href="#contact" class="btn btn-primary">Request a Quote</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero Banner -->
+    <section class="hero">
+      <img src="assets/hero-solar.jpg" alt="Commercial rooftop solar PV array in Rajasthan engineered by PV &amp; G Engineers" class="hero-bg" fetchpriority="high" />
+      <div class="hero-scrim"></div>
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            Deye Solar Inverters &amp; BESS &middot; Jodhpur, Rajasthan
+          </div>
+          <h1>Powering Businesses With Deye Inverters &amp; Energy Storage.</h1>
+          <p class="lead">PV &amp; G Engineers Pvt. Ltd. supplies genuine Deye On-Grid, Hybrid inverters and modular Battery Energy Storage Systems (BESS) alongside turnkey solar EPC across India.</p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Request Bulk Quote</a>
+            <a href="#products" class="btn btn-glass">Explore Products</a>
+          </div>
+          <div class="hero-meta">
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              Bulk Dealer Pricing
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              MNRE &amp; PM Surya Ghar Certified
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              Fast Rajasthan Dispatch
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Corporate KPI Strip -->
+    <section class="kpi-strip" aria-label="Company Highlights">
+      <div class="container kpi-grid">
+        <div class="kpi-item">
+          <div class="kpi-value">2013<em>.</em></div>
+          <div class="kpi-label">Established in Jodhpur, Rajasthan</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-value">98.6<em>%</em></div>
+          <div class="kpi-label">Peak Deye Inverter Efficiency</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-value">6.6<em>MW+</em></div>
+          <div class="kpi-label">Featured EPC &amp; Ground-Mount Projects</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-value">6,000<em>+</em></div>
+          <div class="kpi-label">LFP Battery Cycles (BESS Ready)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Technology Partner Strip -->
+    <div class="partner-strip" aria-label="Authorized Partner &amp; Certifications">
+      <div class="container partner-strip-inner">
+        <span class="partner-label">Authorized Technology Partner &amp; Standards</span>
+        <div class="partner-badges">
+          <a href="https://www.deyeinverter.com/" target="_blank" rel="noopener" class="partner-badge-item" title="Visit official Deye Inverter website">
+            <img src="assets/deye-logo-transparent.png" alt="Deye" class="deye-strip-logo" />
+            <span>Inverters &amp; ESS</span>
+          </a>
+          <span class="partner-badge-item"><span class="cert-dot"></span>MNRE Certified Vendor</span>
+          <span class="partner-badge-item"><span class="cert-dot"></span>PM Surya Ghar Registered</span>
+          <span class="partner-badge-item"><span class="cert-dot"></span>Deye Cloud Monitoring Ready</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Products Showcase -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Deye Distribution Portfolio</div>
+            <h2 class="section-title">Engineered for Performance &amp; Uptime.</h2>
+            <p class="section-sub">Stocked and supported directly by our technical team for solar installers, EPC partners, commercial facilities, and industrial plants.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Filter products">
+            <button class="tab-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="tab-btn" data-filter="ongrid" role="tab" aria-selected="false">On-Grid</button>
+            <button class="tab-btn" data-filter="hybrid" role="tab" aria-selected="false">Hybrid</button>
+            <button class="tab-btn" data-filter="bess" role="tab" aria-selected="false">BESS</button>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <!-- Card 1: Deye On-Grid (Real Official Deye Unit) -->
+          <article class="product-card reveal" data-category="ongrid">
+            <div class="product-media studio-cutout">
+              <span class="product-tag">Popular &middot; 25 kW In Stock</span>
+              <span class="deye-mini-chip"><img src="assets/deye-logo-transparent.png" alt="Deye" /></span>
+              <img src="assets/deye-25kw-ongrid.png" alt="Genuine Deye 25kW Three-Phase On-Grid Solar String Inverter" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-range">3 kW &ndash; 110 kW Range</div>
+              <h3>Deye On-Grid String Inverters</h3>
+              <p>High-yield grid-tied string inverters for residential rooftops and commercial solar plants. Dual MPPT design with Deye Cloud monitoring and IP65 durability.</p>
+              <div class="spec-pills">
+                <span class="spec-pill">Up to 98.6% Eff.</span>
+                <span class="spec-pill">1100V DC Max</span>
+                <span class="spec-pill">IP65 Rated</span>
+                <span class="spec-pill">Type II SPD</span>
+              </div>
+              <div class="product-footer">
+                <button class="link-arrow" data-spec="ongrid">
+                  Technical Specs
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <a href="#contact" class="btn btn-outline btn-sm" data-prefill="Deye On-Grid Inverter">Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Deye Hybrid -->
+          <article class="product-card reveal" data-category="hybrid">
+            <div class="product-media">
+              <span class="product-tag">High &amp; Low Voltage</span>
+              <span class="deye-mini-chip"><img src="assets/deye-logo-transparent.png" alt="Deye" /></span>
+              <img src="assets/product-hybrid.jpg" alt="Deye Hybrid Solar Inverter with Lithium Battery Pack" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-range">3 kW &ndash; 50 kW Range</div>
+              <h3>Deye Hybrid Solar Inverters</h3>
+              <p>Intelligent energy management combining solar, grid, diesel generator, and lithium battery storage. Supports 100% three-phase unbalanced output and parallel scaling.</p>
+              <div class="spec-pills">
+                <span class="spec-pill">100% Unbalanced</span>
+                <span class="spec-pill">Up to 16 Parallel</span>
+                <span class="spec-pill">BMS Auto-Sync</span>
+                <span class="spec-pill">Zero Export</span>
+              </div>
+              <div class="product-footer">
+                <button class="link-arrow" data-spec="hybrid">
+                  Technical Specs
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <a href="#contact" class="btn btn-outline btn-sm" data-prefill="Deye Hybrid Inverter">Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: BESS -->
+          <article class="product-card reveal" data-category="bess">
+            <div class="product-media">
+              <span class="product-tag">Commercial &amp; Utility</span>
+              <span class="deye-mini-chip"><img src="assets/deye-logo-transparent.png" alt="Deye" /></span>
+              <img src="assets/product-bess.jpg" alt="Battery Energy Storage System (BESS) outdoor cabinets" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-range">30 kWh &ndash; MWh+ Scalable</div>
+              <h3>Battery Energy Storage (BESS)</h3>
+              <p>Modular LiFePO<sub>4</sub> high-voltage battery racks (BOS-G series) and outdoor commercial BESS cabinets built for peak shaving, load shifting, and zero-downtime backup.</p>
+              <div class="spec-pills">
+                <span class="spec-pill">LFP Cobalt-Free</span>
+                <span class="spec-pill">&ge;6,000 Cycles</span>
+                <span class="spec-pill">90% DoD</span>
+                <span class="spec-pill">CAN / RS485</span>
+              </div>
+              <div class="product-footer">
+                <button class="link-arrow" data-spec="bess">
+                  Technical Specs
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <a href="#contact" class="btn btn-outline btn-sm" data-prefill="BESS Energy Storage System">Quote</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Highlight (Refined from promotional flyer details) -->
+    <section class="section section-surface" style="padding-top: 72px; padding-bottom: 72px;">
+      <div class="container">
+        <div class="spotlight reveal">
+          <div class="spotlight-content">
+            <div class="spotlight-brand-row">
+              <div class="spotlight-badge">
+                Featured Offer &middot; Special Bulk Pricing Available
+              </div>
+              <img src="assets/deye-logo-transparent.png" alt="Deye" class="spotlight-deye-logo" />
+            </div>
+            <h3>Deye 25kW On-Grid Inverter</h3>
+            <p>Ideal for commercial rooftops, factories, schools, and cold storages. Limited-period distributor discount available on single and bulk installer orders across Rajasthan and pan-India.</p>
+
+            <div class="spotlight-features">
+              <div class="feat-row">
+                <div class="feat-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                </div>
+                High Efficiency (Up to 98.6%)
+              </div>
+              <div class="feat-row">
+                <div class="feat-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                Reliable Performance (IP65)
+              </div>
+              <div class="feat-row">
+                <div class="feat-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                </div>
+                Smart Monitoring (Wi-Fi / 4G)
+              </div>
+              <div class="feat-row">
+                <div class="feat-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                </div>
+                Long Life &amp; Thermal Stability
+              </div>
+            </div>
+
+            <div class="spotlight-specs">
+              <div>
+                <div class="s-spec-val">25 kW</div>
+                <div class="s-spec-lbl">Rated AC Output</div>
+              </div>
+              <div>
+                <div class="s-spec-val">32.5 kW</div>
+                <div class="s-spec-lbl">Max PV Input</div>
+              </div>
+              <div>
+                <div class="s-spec-val">2 MPPT</div>
+                <div class="s-spec-lbl">2+2 String Inputs</div>
+              </div>
+              <div>
+                <div class="s-spec-val">1100 V</div>
+                <div class="s-spec-lbl">Max DC Voltage</div>
+              </div>
+            </div>
+
+            <div class="spotlight-actions">
+              <a href="https://wa.me/919001298345?text=Hello%20PV%20%26%20G%20Engineers%2C%20please%20share%20best%20distributor%20price%20for%20Deye%2025kW%20On-Grid%20Inverter." target="_blank" rel="noopener" class="btn btn-primary">Book Order on WhatsApp</a>
+              <a href="tel:+919001298345" class="btn btn-outline">Call 90012 98345</a>
+            </div>
+          </div>
+          <div class="spotlight-side" style="background: radial-gradient(circle at 50% 42%, #ffffff 0%, #eef2f7 100%);">
+            <img src="assets/deye-25kw-ongrid.png" alt="Genuine Deye 25kW On-Grid Three-Phase Inverter" class="cutout-img" loading="lazy" />
+            <div class="spotlight-caption">SUN-25K-G04 / G05 &middot; 3-Phase String Inverter</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smart Monitoring: Interactive Deye Cloud Preview -->
+    <section class="section" id="monitoring">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Smart Monitoring &middot; Deye Cloud</div>
+            <h2 class="section-title">Real-Time Visibility Across Every Plant.</h2>
+            <p class="section-sub">Give commercial clients and EPC installers 24&times;7 control with 60-second telemetry, string-level alerts, remote firmware upgrades, and multi-site O&amp;M reporting.</p>
+          </div>
+          <a href="https://www.deyecloud.com/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Deye Cloud Portal &nearr;</a>
+        </div>
+
+        <div class="monitor-shell reveal">
+          <div class="monitor-topbar">
+            <div class="monitor-brand">
+              <span class="monitor-brand-pill"><img src="assets/deye-logo-transparent.png" alt="Deye" /></span>
+              <span class="monitor-title-text">Cloud Fleet Preview</span>
+              <span class="monitor-live-pill"><span class="pulse-dot"></span>Demo Telemetry</span>
+            </div>
+            <div class="monitor-site-tabs" role="tablist" aria-label="Select demo plant">
+              <button class="site-tab active" data-site="ongrid" role="tab" aria-selected="true">25 kW On-Grid</button>
+              <button class="site-tab" data-site="hybrid" role="tab" aria-selected="false">25 kW Hybrid + BOS-G</button>
+              <button class="site-tab" data-site="bess" role="tab" aria-selected="false">100 kW C&amp;I BESS</button>
+            </div>
+          </div>
+
+          <div class="monitor-body">
+            <div>
+              <div class="mon-kpi-row">
+                <div class="mon-kpi">
+                  <div class="mon-kpi-label">Solar PV Power</div>
+                  <div class="mon-kpi-val brand" id="monPvPower">21.4 <small>kW</small></div>
+                </div>
+                <div class="mon-kpi">
+                  <div class="mon-kpi-label">Today's Yield</div>
+                  <div class="mon-kpi-val navy" id="monDailyYield">138.6 <small>kWh</small></div>
+                </div>
+                <div class="mon-kpi">
+                  <div class="mon-kpi-label">Efficiency</div>
+                  <div class="mon-kpi-val green" id="monEff">98.4 <small>%</small></div>
+                </div>
+                <div class="mon-kpi">
+                  <div class="mon-kpi-label">CO<sub>2</sub> Saved</div>
+                  <div class="mon-kpi-val" id="monCo2">114 <small>kg</small></div>
+                </div>
+              </div>
+
+              <div class="mon-chart-card">
+                <div class="mon-chart-head">
+                  <strong id="monChartTitle">Daily Generation Curve &mdash; Jodhpur Rooftop (25 kW)</strong>
+                  <div class="mon-legend">
+                    <span><i class="leg-swatch" style="background: #881038;"></i>Solar PV (kW)</span>
+                    <span><i class="leg-swatch" style="background: #0a2472;"></i>Load (kW)</span>
+                  </div>
+                </div>
+                <svg class="mon-svg" id="monChartSvg" viewBox="0 0 600 185" role="img" aria-label="Hourly solar generation and load curve">
+                  <defs>
+                    <linearGradient id="pvAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#881038" stop-opacity="0.22" />
+                      <stop offset="100%" stop-color="#881038" stop-opacity="0.01" />
+                    </linearGradient>
+                  </defs>
+                  <!-- Grid lines -->
+                  <line x1="36" y1="20" x2="584" y2="20" stroke="#edf0f5" stroke-width="1" />
+                  <line x1="36" y1="60" x2="584" y2="60" stroke="#edf0f5" stroke-width="1" />
+                  <line x1="36" y1="100" x2="584" y2="100" stroke="#edf0f5" stroke-width="1" />
+                  <line x1="36" y1="140" x2="584" y2="140" stroke="#dfe4ed" stroke-width="1" />
+                  <!-- Y labels -->
+                  <g fill="#7e8694" font-size="10" font-family="Inter, sans-serif" text-anchor="end">
+                    <text x="30" y="23" id="monYMax">25k</text>
+                    <text x="30" y="63" id="monYMid">16k</text>
+                    <text x="30" y="103" id="monYLow">8k</text>
+                    <text x="30" y="143">0</text>
+                  </g>
+                  <!-- X labels -->
+                  <g fill="#7e8694" font-size="10" font-family="Inter, sans-serif" text-anchor="middle">
+                    <text x="36" y="160">06:00</text>
+                    <text x="127" y="160">08:00</text>
+                    <text x="218" y="160">10:00</text>
+                    <text x="310" y="160">12:00</text>
+                    <text x="401" y="160">14:00</text>
+                    <text x="492" y="160">16:00</text>
+                    <text x="584" y="160">18:00</text>
+                  </g>
+                  <!-- Dynamic paths updated by JS -->
+                  <path id="monPvArea" fill="url(#pvAreaGrad)" d="" />
+                  <path id="monLoadLine" fill="none" stroke="#0a2472" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round" d="" />
+                  <path id="monPvLine" fill="none" stroke="#881038" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="mon-flow-card">
+              <div>
+                <div class="mon-flow-head">
+                  <strong>Live Power Flow</strong>
+                  <span class="mon-status-chip" id="monAlarms">0 Alarms &middot; Normal</span>
+                </div>
+
+                <div class="flow-list">
+                  <div class="flow-item">
+                    <span class="flow-item-left"><span class="flow-dot" style="background: #881038;"></span>PV Generation</span>
+                    <strong id="flowPv">21.4 kW</strong>
+                  </div>
+                  <div class="flow-item">
+                    <span class="flow-item-left"><span class="flow-dot" style="background: #0a2472;"></span>Facility Load</span>
+                    <strong id="flowLoad">14.2 kW</strong>
+                  </div>
+                  <div class="flow-item">
+                    <span class="flow-item-left"><span class="flow-dot" style="background: #15803d;"></span>Grid Interaction</span>
+                    <strong id="flowGrid">Export 7.2 kW</strong>
+                  </div>
+                  <div class="flow-item">
+                    <span class="flow-item-left"><span class="flow-dot" style="background: #d97706;"></span>Battery Storage</span>
+                    <strong id="flowBatt">Not Installed</strong>
+                  </div>
+                </div>
+
+                <div class="soc-bar-wrap">
+                  <div class="soc-label-row">
+                    <span id="monSocLabel">Battery State of Charge (SoC)</span>
+                    <span id="monSocVal">&mdash;</span>
+                  </div>
+                  <div class="soc-track">
+                    <div class="soc-fill" id="monSocBar" style="width: 0%;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mon-disclaimer">
+                Interactive sample telemetry illustrating the Deye Cloud merchant &amp; owner monitoring interface. Available on iOS, Android, and Web (India regional server).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mon-features reveal">
+          <div class="mon-feat-card">
+            <div class="mon-feat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h4>60-Second Live Refresh</h4>
+            <p>High-frequency data logging via Wi-Fi or 4G stick tracks PV strings, grid import/export, load, and battery health in real time.</p>
+          </div>
+          <div class="mon-feat-card">
+            <div class="mon-feat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            </div>
+            <h4>Instant Fault &amp; Alarm Alerts</h4>
+            <p>Pinpoint diagnostic alerts notify O&amp;M teams immediately on grid trips, string anomalies, or thermal derating to protect uptime.</p>
+          </div>
+          <div class="mon-feat-card">
+            <div class="mon-feat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <h4>Remote OTA &amp; ToU Control</h4>
+            <p>Push batch firmware updates, zero-export limits, and Time-of-Use battery charging schedules remotely without extra site visits.</p>
+          </div>
+          <div class="mon-feat-card">
+            <div class="mon-feat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </div>
+            <h4>Multi-Site Fleet Console</h4>
+            <p>Manage dozens of commercial rooftops and BESS installations from one authorized dashboard with Bluetooth offline backfill.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated BESS Section -->
+    <section class="section section-dark" id="bess">
+      <div class="container bess-grid">
+        <div class="reveal">
+          <div class="eyebrow">Battery Energy Storage Systems</div>
+          <h2 class="section-title">Uninterrupted Energy Beyond Sunset.</h2>
+          <p class="section-sub">We design, supply, and commission commercial and industrial BESS solutions tailored to Rajasthan's high solar yield and demanding grid conditions &mdash; cutting diesel runtime and demand charges.</p>
+
+          <div class="bess-flow" aria-label="BESS Energy Architecture">
+            <div class="flow-node">
+              <div class="flow-num">01</div>
+              <strong>Solar PV</strong>
+              <span>Daytime Yield</span>
+            </div>
+            <div class="flow-node">
+              <div class="flow-num">02</div>
+              <strong>Deye Hybrid</strong>
+              <span>Smart PCS</span>
+            </div>
+            <div class="flow-node">
+              <div class="flow-num">03</div>
+              <strong>LFP BESS</strong>
+              <span>HV Storage</span>
+            </div>
+            <div class="flow-node">
+              <div class="flow-num">04</div>
+              <strong>24&times;7 Load</strong>
+              <span>Seamless Power</span>
+            </div>
+          </div>
+
+          <div class="bess-stats">
+            <div class="bess-stat">
+              <strong>&ge;6,000</strong>
+              <span>Charge Cycles (LFP)</span>
+            </div>
+            <div class="bess-stat">
+              <strong>90%</strong>
+              <span>Usable Depth of Discharge</span>
+            </div>
+            <div class="bess-stat">
+              <strong>30&ndash;1000+</strong>
+              <span>kWh Modular Capacity</span>
+            </div>
+          </div>
+
+          <div style="margin-top: 30px;">
+            <a href="#contact" class="btn btn-primary" data-prefill="BESS Energy Storage System">Consult Our BESS Team</a>
+          </div>
+        </div>
+
+        <div class="bess-media reveal">
+          <img src="assets/product-bess.jpg" alt="Utility-scale and commercial BESS installation beside solar array" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Capabilities</div>
+            <h2 class="section-title">From Component Supply to Turnkey EPC.</h2>
+            <p class="section-sub">Backed by over a decade of field engineering, PV &amp; G supports every phase of a solar or storage asset.</p>
+          </div>
+          <a href="https://pvgengineers.in/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Visit Legacy Site &nearr;</a>
+        </div>
+
+        <div class="services-grid reveal">
+          <div class="service-card">
+            <div class="service-num">01</div>
+            <h3>Inverter &amp; BESS Supply</h3>
+            <p>Direct wholesale distribution of Deye on-grid, hybrid inverters, and LFP storage batteries with dealer-friendly pricing and technical sizing.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-num">02</div>
+            <h3>Turnkey Solar EPC</h3>
+            <p>End-to-end engineering, procurement, and construction for residential, commercial, industrial rooftop, and ground-mount PV plants.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-num">03</div>
+            <h3>Consultancy &amp; Audits</h3>
+            <p>Feasibility reports, detailed project design, energy audits, load analysis, and grid-interconnection documentation for developers.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-num">04</div>
+            <h3>O&amp;M Support</h3>
+            <p>Preventive maintenance, inverter diagnostics, generation tracking, and warranty coordination to keep assets running at peak PR.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Portfolio -->
+    <section class="section section-surface" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Track Record</div>
+            <h2 class="section-title">Selected Solar Executions.</h2>
+            <p class="section-sub">Trusted by industrial groups, energy developers, and commercial enterprises across Rajasthan and India.</p>
+          </div>
+        </div>
+
+        <div class="projects-wrap reveal">
+          <table class="projects-table">
+            <thead>
+              <tr>
+                <th>Capacity</th>
+                <th>Location</th>
+                <th>Client / Partner</th>
+                <th>Scope</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="cap-badge">2.5 MW</span></td>
+                <td>Shahpura, Bhilwara</td>
+                <td><strong>ATHA Group</strong></td>
+                <td>I&amp;C Ground-Mount Solar Power Plant</td>
+              </tr>
+              <tr>
+                <td><span class="cap-badge">2.0 MW</span></td>
+                <td>Jhansi, Uttar Pradesh</td>
+                <td><strong>USPEL</strong></td>
+                <td>Ground-Mount Solar Power Plant</td>
+              </tr>
+              <tr>
+                <td><span class="cap-badge">1.0 MW</span></td>
+                <td>Bhawad, Jodhpur</td>
+                <td><strong>SNCA</strong></td>
+                <td>Consultancy &amp; Turnkey Execution</td>
+              </tr>
+              <tr>
+                <td><span class="cap-badge">600 kW</span></td>
+                <td>Tinwari, Jodhpur</td>
+                <td><strong>JUWI</strong></td>
+                <td>Ground-Mount Solar Power Plant</td>
+              </tr>
+              <tr>
+                <td><span class="cap-badge">300 kW</span></td>
+                <td>Basni, Jodhpur</td>
+                <td><strong>Industrial Client</strong></td>
+                <td>Commercial Rooftop Solar Plant</td>
+              </tr>
+              <tr>
+                <td><span class="cap-badge">250 kW</span></td>
+                <td>Jodhpur, Rajasthan</td>
+                <td><strong>Saraswati Exports</strong></td>
+                <td>Turnkey Solar Power Plant</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="clients-bar reveal">
+          <span class="clients-label">Key Clients</span>
+          <span class="client-name">Saraswati Exports</span>
+          <span class="client-name">ATHA Group</span>
+          <span class="client-name">Puneet Metal</span>
+          <span class="client-name">Mehta Enterprises</span>
+          <span class="client-name">Rajlaxmi Groups</span>
+          <span class="client-name">Kawad Metals</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section class="section" id="contact">
+      <div class="container" id="location">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Get In Touch</div>
+            <h2 class="section-title">Request a Quote or Visit Our Office.</h2>
+            <p class="section-sub">Fast response for Deye dealer pricing, project sizing, BESS consultations, and bulk dispatches from Jodhpur.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Inquiry Form -->
+          <div class="contact-panel reveal">
+            <div>
+              <h3 style="font-size: 22px; font-weight: 700;">Quick Business Inquiry</h3>
+              <p style="font-size: 14px; color: var(--muted); margin-top: 6px;">Submits directly to our sales desk via WhatsApp or email &mdash; zero waiting.</p>
+
+              <form id="quoteForm">
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+91 9XXXXXXXXX" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="company">Company / Firm</label>
+                    <input type="text" id="company" name="company" placeholder="Optional" />
+                  </div>
+                  <div class="form-field">
+                    <label for="interest">Requirement *</label>
+                    <select id="interest" name="interest" required>
+                      <option value="Deye 25kW On-Grid Inverter (Bulk Offer)">Deye 25kW On-Grid Inverter (Offer)</option>
+                      <option value="Deye On-Grid Inverter">Deye On-Grid Inverter (3&ndash;110 kW)</option>
+                      <option value="Deye Hybrid Inverter">Deye Hybrid Inverter (3&ndash;50 kW)</option>
+                      <option value="BESS Energy Storage System">BESS Energy Storage System</option>
+                      <option value="Turnkey Solar EPC">Turnkey Solar EPC Project</option>
+                    </select>
+                  </div>
+                  <div class="form-field full">
+                    <label for="message">Quantity / Plant Capacity / Message</label>
+                    <textarea id="message" name="message" placeholder="e.g., Need pricing for 5 units of 25kW Deye On-Grid inverter delivered in Jodhpur."></textarea>
+                  </div>
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Send via WhatsApp</button>
+                  <button type="button" id="emailBtn" class="btn btn-outline">Send via Email</button>
+                </div>
+                <p class="form-note">Direct Sales Line: <strong>+91 90012 98345</strong> &middot; Mon&ndash;Sat, 10:00 AM &ndash; 7:00 PM IST</p>
+              </form>
+            </div>
+          </div>
+
+          <!-- Embedded Map & Address Card -->
+          <div class="map-card reveal">
+            <div class="map-frame-wrap">
+              <iframe
+                title="PV &amp; G Engineers Pvt. Ltd. — Jodhpur Office Location"
+                src="https://maps.google.com/maps?q=Umed+Heights,+CAZRI+Road,+Jodhpur,+Rajasthan+342001&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="map-details">
+              <div class="info-row">
+                <div class="info-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <strong>Head Office</strong>
+                  404, Umed Heights, Near CAZRI Road,<br />Jodhpur, Rajasthan &ndash; 342001, India
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.86 19.86 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <strong>Phone</strong>
+                  <a href="tel:+919001298345">+91 90012 98345</a> &nbsp;/&nbsp; <a href="tel:+919829784345">+91 98297 84345</a>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:info@pvgengineers.in">info@pvgengineers.in</a> &nbsp;&middot;&nbsp; <a href="mailto:pvgengineers@gmail.com">pvgengineers@gmail.com</a>
+                </div>
+              </div>
+
+              <a href="https://maps.app.goo.gl/DBWo6WYu5Fsma9Ri7" target="_blank" rel="noopener" class="btn btn-dark btn-sm" style="align-self: flex-start; margin-top: 2px;">
+                Open Exact Pin in Google Maps &nearr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Corporate Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logos">
+            <div class="footer-logo-badge">
+              <img src="assets/pvg-logo-transparent.png" alt="PV &amp; G Engineers Pvt. Ltd." width="180" height="52" />
+            </div>
+            <div class="footer-logo-badge" title="Authorized Deye Partner">
+              <img src="assets/deye-logo-transparent.png" alt="Deye Inverter Technology" class="deye-foot-logo" />
+            </div>
+          </div>
+          <p class="desc">Upgrade The Energy. Authorized distributor of Deye Solar &amp; Hybrid Inverters, Battery Energy Storage Systems (BESS), and turnkey solar EPC specialists since 2013.</p>
+        </div>
+
+        <div>
+          <h4>Solutions</h4>
+          <ul class="footer-links">
+            <li><a href="#products">Deye On-Grid Inverters</a></li>
+            <li><a href="#products">Deye Hybrid Inverters</a></li>
+            <li><a href="#bess">BESS Storage Systems</a></li>
+            <li><a href="#services">Turnkey Solar EPC</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#projects">Completed Projects</a></li>
+            <li><a href="#services">Engineering Services</a></li>
+            <li><a href="#location">Office Location</a></li>
+            <li><a href="https://pvgengineers.in/" target="_blank" rel="noopener">pvgengineers.in &nearr;</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+919001298345">+91 90012 98345</a></li>
+            <li><a href="tel:+919829784345">+91 98297 84345</a></li>
+            <li><a href="mailto:info@pvgengineers.in">info@pvgengineers.in</a></li>
+            <li><a href="https://maps.app.goo.gl/DBWo6WYu5Fsma9Ri7" target="_blank" rel="noopener">Google Maps Pin &nearr;</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 PV &amp; G Engineers Pvt. Ltd. All rights reserved.</span>
+        <span>404, Umed Heights, CAZRI Road, Jodhpur &ndash; 342001</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Technical Specs Modal -->
+  <div class="modal-backdrop" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <div class="eyebrow" style="margin-bottom: 6px;" id="modalEyebrow">Technical Overview</div>
+          <h3 id="modalTitle">Product Specifications</h3>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Close specifications">&times;</button>
+      </div>
+      <div class="modal-body">
+        <table class="spec-table" id="modalTable"></table>
+      </div>
+      <div class="modal-foot" style="justify-content: space-between;">
+        <a href="https://www.deyeinverter.com/" target="_blank" rel="noopener" class="link-arrow" style="font-size: 13px; color: var(--muted);">deyeinverter.com &nearr;</a>
+        <div style="display: flex; gap: 10px;">
+          <button class="btn btn-outline btn-sm" id="modalDismiss">Close</button>
+          <a href="#contact" class="btn btn-primary btn-sm" id="modalQuoteBtn">Request Best Price</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Action -->
+  <a href="https://wa.me/919001298345?text=Hello%20PV%20%26%20G%20Engineers%2C%20I%20would%20like%20to%20inquire%20about%20Deye%20solar%20inverters%20and%20BESS." target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 13.99c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.12-.42-.13-.95-.31-1.64-.61-2.88-1.24-4.76-4.15-4.9-4.34-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.95.92.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+  </a>
+
+  <script>
+    // Header scroll shadow & mobile navigation
+    const header = document.getElementById("siteHeader");
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    window.addEventListener("scroll", () => {
+      header.classList.toggle("scrolled", window.scrollY > 12);
+    }, { passive: true });
+
+    menuBtn.addEventListener("click", () => {
+      const open = mobileMenu.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+    });
+
+    mobileMenu.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => {
+        mobileMenu.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // Product Category Filter Tabs
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const productCards = document.querySelectorAll(".product-card");
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        tabBtns.forEach((b) => {
+          b.classList.remove("active");
+          b.setAttribute("aria-selected", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-selected", "true");
+
+        productCards.forEach((card) => {
+          const match = filter === "all" || card.dataset.category === filter;
+          card.classList.toggle("hidden", !match);
+        });
+      });
+    });
+
+    // Technical Specifications Modal Data (Deye official specs)
+    const specData = {
+      ongrid: {
+        eyebrow: "Reference Model · SUN-25K-G04 / G05",
+        title: "Deye 25kW On-Grid String Inverter",
+        interest: "Deye 25kW On-Grid Inverter (Bulk Offer)",
+        rows: [
+          ["Max. PV Input Power", "32.5 kW"],
+          ["Max. PV Input Voltage", "1100 V DC"],
+          ["MPPT Voltage Range", "200 – 1000 V"],
+          ["MPP Trackers / Strings", "2 MPPT / 2+2 Strings"],
+          ["Rated AC Output Power", "25 kW (3-Phase, 3L+N+PE)"],
+          ["Max. Apparent AC Power", "27.5 kVA"],
+          ["Max. Efficiency", "98.5% – 98.6%"],
+          ["Output THDi", "< 3% at rated power"],
+          ["Protection Rating", "IP65 (Outdoor Ready)"],
+          ["Surge & Safety", "Type II DC/AC SPD, Anti-Islanding"],
+          ["Weight (G05 / G04)", "~20.0 kg / ~28.7 kg"],
+          ["Monitoring", "RS485, RS232, Wi-Fi / 4G Option"]
+        ]
+      },
+      hybrid: {
+        eyebrow: "Reference Model · SUN-25K-SG01HP3-EU-AM2",
+        title: "Deye 25kW HV Hybrid Inverter",
+        interest: "Deye Hybrid Inverter",
+        rows: [
+          ["Max. PV Input Power", "32.5 kW"],
+          ["Max. PV Input Voltage", "1000 V DC"],
+          ["MPPT Trackers / Strings", "2 MPPT / 2+2 Strings"],
+          ["Rated AC Output", "25 kW (3-Phase)"],
+          ["3-Phase Unbalanced Output", "100% Supported per Phase"],
+          ["Battery Voltage Range", "160 – 700 V (High Voltage)"],
+          ["Max. Charge / Discharge", "50 A / 50 A"],
+          ["Peak Off-Grid Power", "2× Rated Power (10 sec)"],
+          ["Max. Efficiency", "97.6% (MPPT 99.9%)"],
+          ["Parallel Operation", "Up to 16 Units"],
+          ["Protection Rating", "IP65"],
+          ["Weight & Dimensions", "30.5 kg · 408 × 638 × 237 mm"]
+        ]
+      },
+      bess: {
+        eyebrow: "Reference Series · Deye BOS-G Modular HV",
+        title: "Battery Energy Storage System (BESS)",
+        interest: "BESS Energy Storage System",
+        rows: [
+          ["Battery Chemistry", "LiFePO₄ (LFP, Cobalt-Free)"],
+          ["Single Module Spec", "5.12 kWh (51.2V, 100Ah)"],
+          ["Rack Capacity Options", "30.72 / 40.96 / 61.44 kWh+"],
+          ["Scalable Commercial Range", "30 kWh to MWh+ Containers"],
+          ["Recommended DoD", "90%"],
+          ["Nominal Charge/Discharge", "100 A (125 A Peak / 2 min)"],
+          ["Cycle Life", "≥ 6,000 Cycles (25°C, 70% EOL)"],
+          ["Communication", "CAN 2.0, RS485"],
+          ["Battery Management", "Smart BMS Cell Balancing"],
+          ["Safety Certifications", "IEC62619, UL9540A, UN38.3, CE"]
+        ]
+      }
+    };
+
+    const modal = document.getElementById("specModal");
+    const modalEyebrow = document.getElementById("modalEyebrow");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalTable = document.getElementById("modalTable");
+    const modalQuoteBtn = document.getElementById("modalQuoteBtn");
+    const interestSelect = document.getElementById("interest");
+
+    function closeModal() {
+      modal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    document.querySelectorAll("[data-spec]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const d = specData[btn.dataset.spec];
+        if (!d) return;
+        modalEyebrow.textContent = d.eyebrow;
+        modalTitle.textContent = d.title;
+        modalTable.innerHTML = d.rows
+          .map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`)
+          .join("");
+        modalQuoteBtn.dataset.prefill = d.interest;
+        modal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      });
+    });
+
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    document.getElementById("modalDismiss").addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+
+    // Prefill dropdown on Quote buttons
+    document.querySelectorAll("[data-prefill]").forEach((el) => {
+      el.addEventListener("click", () => {
+        const val = el.dataset.prefill;
+        if (val && interestSelect) interestSelect.value = val;
+        if (modal.classList.contains("open")) closeModal();
+      });
+    });
+
+    // Inquiry Form -> WhatsApp / Email
+    const quoteForm = document.getElementById("quoteForm");
+    function getMessageText() {
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const company = document.getElementById("company").value.trim();
+      const interest = document.getElementById("interest").value;
+      const msg = document.getElementById("message").value.trim();
+      return [
+        "Hello PV & G Engineers Pvt. Ltd.,",
+        "",
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        company ? `Company: ${company}` : null,
+        `Requirement: ${interest}`,
+        msg ? `Details: ${msg}` : null
+      ].filter(Boolean).join("\n");
+    }
+
+    quoteForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const text = encodeURIComponent(getMessageText());
+      window.open(`https://wa.me/919001298345?text=${text}`, "_blank", "noopener");
+    });
+
+    document.getElementById("emailBtn").addEventListener("click", () => {
+      if (!quoteForm.reportValidity()) return;
+      const interest = document.getElementById("interest").value;
+      const subject = encodeURIComponent(`Inquiry: ${interest} — PV & G Engineers`);
+      const body = encodeURIComponent(getMessageText());
+      window.location.href = `mailto:info@pvgengineers.in?subject=${subject}&body=${body}`;
+    });
+
+    // Interactive Deye Cloud Monitoring Preview Data
+    const monitorData = {
+      ongrid: {
+        title: "Daily Generation Curve — Jodhpur Rooftop (25 kW)",
+        pv: "21.4",
+        yield: "138.6",
+        eff: "98.4",
+        co2: "114",
+        flowPv: "21.4 kW",
+        flowLoad: "14.2 kW",
+        flowGrid: "Export 7.2 kW",
+        flowBatt: "Not Installed",
+        soc: 0,
+        socText: "Grid-Tied Only",
+        yLabels: ["25k", "16k", "8k"],
+        maxVal: 26,
+        pvCurve: [0.4, 5.2, 13.8, 22.1, 23.4, 17.6, 8.9, 1.8],
+        loadCurve: [6.0, 8.5, 13.2, 15.0, 14.2, 13.6, 10.4, 7.2]
+      },
+      hybrid: {
+        title: "Daily Solar + Storage Profile — Hybrid 25 kW + BOS-G",
+        pv: "22.8",
+        yield: "149.2",
+        eff: "97.6",
+        co2: "123",
+        flowPv: "22.8 kW",
+        flowLoad: "13.5 kW",
+        flowGrid: "Zero Export",
+        flowBatt: "Charging 9.3 kW",
+        soc: 82,
+        socText: "82% · 50.3 kWh",
+        yLabels: ["25k", "16k", "8k"],
+        maxVal: 26,
+        pvCurve: [0.8, 6.4, 15.2, 23.0, 24.1, 18.8, 9.6, 2.2],
+        loadCurve: [5.5, 7.2, 11.8, 13.5, 13.2, 14.8, 12.1, 9.4]
+      },
+      bess: {
+        title: "Commercial Peak-Shaving Curve — 100 kW C&I BESS Plant",
+        pv: "88.5",
+        yield: "564.0",
+        eff: "97.9",
+        co2: "462",
+        flowPv: "88.5 kW",
+        flowLoad: "62.4 kW",
+        flowGrid: "Export 4.1 kW",
+        flowBatt: "Charging 22.0 kW",
+        soc: 91,
+        socText: "91% · 218 kWh",
+        yLabels: ["100k", "66k", "33k"],
+        maxVal: 105,
+        pvCurve: [3.0, 21.0, 56.0, 88.5, 94.0, 72.0, 36.0, 7.5],
+        loadCurve: [28.0, 44.0, 62.0, 68.0, 62.4, 59.0, 46.0, 33.0]
+      }
+    };
+
+    function buildSvgPath(values, maxVal) {
+      const startX = 36, endX = 584, topY = 20, baseY = 140;
+      const step = (endX - startX) / (values.length - 1);
+      const pts = values.map((v, i) => [
+        startX + i * step,
+        baseY - (Math.min(v, maxVal) / maxVal) * (baseY - topY)
+      ]);
+      let d = `M ${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+      for (let i = 1; i < pts.length; i++) {
+        const cx = ((pts[i - 1][0] + pts[i][0]) / 2).toFixed(1);
+        d += ` C ${cx} ${pts[i - 1][1].toFixed(1)}, ${cx} ${pts[i][1].toFixed(1)}, ${pts[i][0].toFixed(1)} ${pts[i][1].toFixed(1)}`;
+      }
+      return { line: d, area: `${d} L ${endX} ${baseY} L ${startX} ${baseY} Z` };
+    }
+
+    function renderMonitor(key) {
+      const d = monitorData[key];
+      if (!d) return;
+      document.getElementById("monChartTitle").textContent = d.title;
+      document.getElementById("monPvPower").innerHTML = `${d.pv} <small>kW</small>`;
+      document.getElementById("monDailyYield").innerHTML = `${d.yield} <small>kWh</small>`;
+      document.getElementById("monEff").innerHTML = `${d.eff} <small>%</small>`;
+      document.getElementById("monCo2").innerHTML = `${d.co2} <small>kg</small>`;
+      document.getElementById("flowPv").textContent = d.flowPv;
+      document.getElementById("flowLoad").textContent = d.flowLoad;
+      document.getElementById("flowGrid").textContent = d.flowGrid;
+      document.getElementById("flowBatt").textContent = d.flowBatt;
+      document.getElementById("monSocVal").textContent = d.socText;
+      document.getElementById("monSocBar").style.width = `${d.soc}%`;
+      document.getElementById("monYMax").textContent = d.yLabels[0];
+      document.getElementById("monYMid").textContent = d.yLabels[1];
+      document.getElementById("monYLow").textContent = d.yLabels[2];
+
+      const pvPaths = buildSvgPath(d.pvCurve, d.maxVal);
+      const loadPaths = buildSvgPath(d.loadCurve, d.maxVal);
+      document.getElementById("monPvLine").setAttribute("d", pvPaths.line);
+      document.getElementById("monPvArea").setAttribute("d", pvPaths.area);
+      document.getElementById("monLoadLine").setAttribute("d", loadPaths.line);
+    }
+
+    const siteTabs = document.querySelectorAll(".site-tab");
+    siteTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        siteTabs.forEach((t) => {
+          t.classList.remove("active");
+          t.setAttribute("aria-selected", "false");
+        });
+        tab.classList.add("active");
+        tab.setAttribute("aria-selected", "true");
+        renderMonitor(tab.dataset.site);
+      });
+    });
+    renderMonitor("ongrid");
+
+    // Lightweight Scroll Reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
